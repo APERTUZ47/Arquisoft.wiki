@@ -10,7 +10,8 @@
 
 # Vista de información (diagrama de dominio)
 
-![Diagrama de dominio - Provesii]()
+[Modelo de dominio.pdf](https://github.com/user-attachments/files/22047468/Modelo.de.dominio.pdf)
+
 
 # Vista funcional (diagrama de componentes)
 [modelo componentes.pdf](https://github.com/user-attachments/files/22047390/modelo.componentes.pdf)
