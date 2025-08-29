@@ -1,9 +1,1 @@
-- El proyecto se compiló sin errores​.
-- Las pruebas unitarias corrieron exitosamente​.
-- La característica fue aprobada por el diseñador​.
-- La característica fue aprobada por el Product Owner​.
-- La característica se probó contra los criterios de aceptación​.
-- La característica fue documentada​.
-- Se hizo revisión par del código implementado.
-
-ESTE ES EL EJEMPLO ALTERAR SEGÚN SEA NECESARIO "BORRAR ESTA LINEA ANTES DE LA ENTREGA"
+<img width="501" height="257" alt="image" src="https://github.com/user-attachments/assets/90251524-6c4c-458c-9ee2-1dd0777ea28a" />
