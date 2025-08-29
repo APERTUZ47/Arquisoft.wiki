@@ -1,8 +1,8 @@
-<h2>Líder</h2>  
+**Líder**
 
 Julian Rafael Pinto  
 
-## Índice  
+**Índice**  
 - [Backlog de arquitectura](Backlog-de-arquitectura)  
 - [Motivadores](Motivadores)  
 - [Restricciones](Restricciones)  
