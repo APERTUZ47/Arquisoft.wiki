@@ -6,7 +6,8 @@
 
 
 # Vista de contexto
-![Diagrama de contexto - Provesii]()
+[Vista de contexto.pdf](https://github.com/user-attachments/files/22047509/Vista.de.contexto.pdf)
+
 
 # Vista de información (diagrama de dominio)
 
