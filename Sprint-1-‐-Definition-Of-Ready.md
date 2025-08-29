@@ -1,9 +1,1 @@
-- El ASR está escrito en el formato correcto ("Yo como \<_fuente_\>, dado que \<_ambiente_\>, cuando \<_estímulo_\>, quiero \<_respuesta_\>. Esto debe suceder en <_medida de respuesta_>.")​.
-- El ASR debe estar estimado por el equipo​.
-- El equipo debe tener claro como funcionaría la característica​.
-- El ASR fue validado usando el modelo INVEST​.
-- El ASR tiene el alcance necesario para ser cubierto en un sprint​.
-- No hay dependencias externas que bloqueen la entrega del ASR.
-- La persona que aceptará el ASR está identificada.
-
-ESTE ES EL EJEMPLO ALTERAR SEGÚN SEA NECESARIO "BORRAR ESTA LINEA ANTES DE LA ENTREGA"
+<img width="489" height="346" alt="image" src="https://github.com/user-attachments/assets/f3eb082c-ea76-46fd-af10-036245a12864" />
