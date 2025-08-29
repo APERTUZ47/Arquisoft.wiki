@@ -4,6 +4,7 @@
 3. [Vista funcional](#vista-funcional-diagrama-de-componentes)
 4. [Vista de despliegue](#vista-de-despliegue)
 
+
 # Vista de contexto
 ![Diagrama de contexto - Provesii]()
 
@@ -12,7 +13,7 @@
 ![Diagrama de dominio - Provesii]()
 
 # Vista funcional (diagrama de componentes)
-![Diagrama de componentes - Provesii]()
+[modelo componentes.pdf](https://github.com/user-attachments/files/22047390/modelo.componentes.pdf)
 
 # Vista de despliegue
 ![Diagrama de despliegue - Provesii](https://github.com/user-attachments/assets/4689249d-365d-4c26-ada8-c0507f3949e5)
