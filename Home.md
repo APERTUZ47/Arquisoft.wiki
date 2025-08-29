@@ -1,6 +1,6 @@
 # Arquitectura y Diseño de Software
 
-## Los Micos
+## Los Micos G02
 
 ### _Integrantes_
 NNicolás Baquero Ospino - 202124689 - n.baqueroo@uniandes.edu.co  
