@@ -1,12 +1,16 @@
 ### Requisitos Arquitectónicamente Significativos (ASRs)
-1. [ASR1 - Latencia - Reservar espacio de parqueadero como persona natural](#)
-2. [ASR2 - \<Atributo de Calidad\> - <Título del ASR>](#)
-
-    ...
-
-<ol start="15">
-  <li><a href="#">ASR15 - &lt;Atributo de Calidad&gt; - &lt;Título del ASR&gt;</a></li>
-</ol>
-
-
-**Nota:** Cada ASR está enlazado con el registro en el tablero de seguimiento.
+1. [ASR-01 Seguridad: Trazabilidad de productos y responsables](https://dev.azure.com/ISIS2503-202520-S5-G2-LosMicos/Proyecto-Uno/_wiki/wikis/Proyecto-Uno.wiki/1/DoD-del-Grupo)
+2. [ASR-02 Usabilidad: Acceso rápido a la ubicación de productos](https://dev.azure.com/ISIS2503-202520-S5-G2-LosMicos/Proyecto-Uno/_wiki/wikis/Proyecto-Uno.wiki/1/DoD-del-Grupo)
+3. [ASR-03 Disponibilidad: Cambio de estado de productos](https://dev.azure.com/ISIS2503-202520-S5-G2-LosMicos/Proyecto-Uno/_wiki/wikis/Proyecto-Uno.wiki/1/DoD-del-Grupo)
+4. [ASR-04 Desempeño: Confirmación automática de pedidos grandes](https://dev.azure.com/ISIS2503-202520-S5-G2-LosMicos/Proyecto-Uno/_wiki/wikis/Proyecto-Uno.wiki/1/DoD-del-Grupo)
+5. [ASR-05 Usabilidad: Seguimiento en tiempo real de pedidos](https://dev.azure.com/ISIS2503-202520-S5-G2-LosMicos/Proyecto-Uno/_wiki/wikis/Proyecto-Uno.wiki/1/DoD-del-Grupo)
+6. [ASR-06 Mantenibilidad: Módulo de devoluciones y reclamaciones](https://dev.azure.com/ISIS2503-202520-S5-G2-LosMicos/Proyecto-Uno/_wiki/wikis/Proyecto-Uno.wiki/1/DoD-del-Grupo)
+7. [ASR-07 Desempeño: Monitoreo básico del WMS](https://dev.azure.com/ISIS2503-202520-S5-G2-LosMicos/Proyecto-Uno/_wiki/wikis/Proyecto-Uno.wiki/1/DoD-del-Grupo)
+8. [ASR-08 Seguridad: Respaldo automático de datos](https://dev.azure.com/ISIS2503-202520-S5-G2-LosMicos/Proyecto-Uno/_wiki/wikis/Proyecto-Uno.wiki/1/DoD-del-Grupo)
+9. [ASR-09 Usabilidad: Capacitación interactiva](https://dev.azure.com/ISIS2503-202520-S5-G2-LosMicos/Proyecto-Uno/_wiki/wikis/Proyecto-Uno.wiki/1/DoD-del-Grupo)
+10. [ASR-10 Interoperabilidad: Integración automática con ERP](https://dev.azure.com/ISIS2503-202520-S5-G2-LosMicos/Proyecto-Uno/_wiki/wikis/Proyecto-Uno.wiki/1/DoD-del-Grupo)
+11. [ASR-11 Mantenibilidad: Consistencia ERP–WMS](https://dev.azure.com/ISIS2503-202520-S5-G2-LosMicos/Proyecto-Uno/_wiki/wikis/Proyecto-Uno.wiki/1/DoD-del-Grupo)
+12. [ASR-12 Disponibilidad: Continuidad operativa](https://dev.azure.com/ISIS2503-202520-S5-G2-LosMicos/Proyecto-Uno/_wiki/wikis/Proyecto-Uno.wiki/1/DoD-del-Grupo)
+13. [ASR-13 Desempeño: Escalabilidad en concurrencia](https://dev.azure.com/ISIS2503-202520-S5-G2-LosMicos/Proyecto-Uno/_wiki/wikis/Proyecto-Uno.wiki/1/DoD-del-Grupo)
+14. [ASR-14 Usabilidad: Alertas de inventario agotándose](https://dev.azure.com/ISIS2503-202520-S5-G2-LosMicos/Proyecto-Uno/_wiki/wikis/Proyecto-Uno.wiki/1/DoD-del-Grupo)
+15. [ASR-15 Seguridad: Control de accesos y permisos](https://dev.azure.com/ISIS2503-202520-S5-G2-LosMicos/Proyecto-Uno/_wiki/wikis/Proyecto-Uno.wiki/1/DoD-del-Grupo)
