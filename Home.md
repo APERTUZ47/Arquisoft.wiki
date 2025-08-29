@@ -1,6 +1,6 @@
 # Arquitectura y Diseño de Software
 
-## Los Monos
+## Los Micos
 
 ### _Integrantes_
 NNicolás Baquero Ospino - 202124689 - n.baqueroo@uniandes.edu.co  
